@@ -1,1 +1,0 @@
-# The MMPI Synthesis
